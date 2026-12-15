@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Section Exporter Pro — экспортёр секций для Adobe InDesign">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ff3d7f" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff3d7f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- фон -->
+  <rect width="1200" height="400" fill="#0a0910"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+  <ellipse cx="240" cy="120" rx="420" ry="260" fill="url(#glow)"/>
+  <ellipse cx="1010" cy="320" rx="380" ry="240" fill="url(#glow2)"/>
+
+  <!-- верхняя линейка -->
+  <rect x="0" y="0" width="1200" height="4" fill="#ff3d7f"/>
+
+  <!-- логотип-марка -->
+  <g transform="translate(72,64)">
+    <rect width="52" height="52" rx="12" fill="#ff3d7f"/>
+    <text x="26" y="38" text-anchor="middle" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#ffffff">S</text>
+  </g>
+
+  <!-- заголовок -->
+  <text x="72" y="212" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-size="76" font-weight="900" letter-spacing="2"
+        fill="none" stroke="#ede8f4" stroke-opacity="0.65" stroke-width="1.6">ЭКСПОРТЁР</text>
+  <text x="72" y="292" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-size="76" font-weight="900" letter-spacing="2" fill="#ede8f4">СЕКЦИЙ</text>
+  <text x="530" y="292" font-family="'Arial Black', Arial, Helvetica, sans-serif" font-size="76" font-weight="900" letter-spacing="2" fill="#ff3d7f">PRO</text>
+
+  <!-- подзаголовок -->
+  <text x="76" y="344" font-family="'Courier New', Courier, monospace" font-size="19" letter-spacing="5.5" fill="#9b94ac">
+    ADOBE INDESIGN · EXTENDSCRIPT · V2.5 · MIT
+  </text>
+
+  <!-- схема: папка → файлы -->
+  <g transform="translate(760,118)">
+    <!-- папка -->
+    <path d="M0 26h58l14 16h150a12 12 0 0 1 12 12v96a12 12 0 0 1-12 12H12A12 12 0 0 1 0 150V26z" fill="#151221" stroke="#ff3d7f" stroke-width="2.5"/>
+    <text x="102" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#ede8f4">История района</text>
+    <rect x="26" y="98" width="152" height="8" rx="4" fill="#ff3d7f" fill-opacity="0.75"/>
+    <rect x="26" y="116" width="96" height="8" rx="4" fill="#ffffff" fill-opacity="0.18"/>
+
+    <!-- поток -->
+    <path d="M240 96h64" stroke="#ffb454" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <path d="M296 86l16 10-16 10" fill="none" stroke="#ffb454" stroke-width="2.5"/>
+
+    <!-- RTF -->
+    <g transform="translate(330,44)">
+      <path d="M0 8a8 8 0 0 1 8-8h50l24 24v84a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8z" fill="#1b1728" stroke="#6bc7ff" stroke-width="2.5"/>
+      <rect x="16" y="36" width="48" height="6" rx="3" fill="#6bc7ff" fill-opacity="0.8"/>
+      <rect x="16" y="52" width="48" height="6" rx="3" fill="#ffffff" fill-opacity="0.25"/>
+      <rect x="16" y="68" width="32" height="6" rx="3" fill="#ffffff" fill-opacity="0.25"/>
+      <text x="44" y="126" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" fill="#6bc7ff">.rtf</text>
+    </g>
+
+    <!-- csv -->
+    <g transform="translate(330,206)">
+      <path d="M0 8a8 8 0 0 1 8-8h50l24 24v64a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8z" fill="#1b1728" stroke="#7c5cff" stroke-width="2.5"/>
+      <text x="44" y="76" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" fill="#cba6f7">.csv</text>
+    </g>
+  </g>
+
+  <!-- нижняя линейка -->
+  <rect x="0" y="396" width="1200" height="4" fill="#7c5cff"/>
+</svg>
